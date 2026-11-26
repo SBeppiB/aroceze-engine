@@ -1,8 +1,7 @@
 # DiffSinger compatibility assessment (ArocezeEngine)
 
-> Verified 2026-11-06 against the local OpenVPI checkout at
-> `C:\Users\endle\AppData\Local\Temp\opencode\DiffSingerVPI`. This is the
-> maintained OpenVPI codebase, not the older 24 kHz original implementation.
+> Verified against the maintained OpenVPI DiffSinger checkout (44.1 kHz). This is
+> the maintained OpenVPI codebase, not the older 24 kHz original implementation.
 
 ## Verified checkout
 
