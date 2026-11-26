@@ -1,0 +1,18 @@
+# Patch for upstream pc-ddsp (https://github.com/yxlllc/pc-ddsp)
+# Apply after cloning into external/pc-ddsp:
+#   cd external/pc-ddsp && patch -p1 < ../../patches/pc-ddsp-data_loaders.patch
+#
+# Change: librosa.get_duration(path=...) -> librosa.get_duration(filename=...)
+# (librosa API rename in newer versions)
+
+--- a/data_loaders.py
++++ b/data_loaders.py
+@@ -118,7 +118,7 @@ class AudioDataset(Dataset):
+             
+         def _load_single_file(name):
+             path_audio = os.path.join(self.path_root, 'audio', name) + '.wav'
+-            duration = librosa.get_duration(path = path_audio, sr = self.sample_rate)
++            duration = librosa.get_duration(filename = path_audio, sr = self.sample_rate)
+             
+             path_f0 = os.path.join(self.path_root, 'f0', name) + '.npy'
+             f0 = np.load(path_f0)

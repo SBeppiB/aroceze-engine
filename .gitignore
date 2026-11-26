@@ -194,6 +194,16 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 
+# Generated audio output (examples/render_demo.py)
+output/
+*.wav
+
+# Generated datasets (examples/generate_dataset.py) - reproducible via the generator
+dataset/
+dataset_full/
+dataset_v2_small/
+dataset_v2_full/
+
 # Cursor
 #  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
 #  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
@@ -205,3 +215,45 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Obsidian personal workspace (machine/user-specific)
+.obsidian/
+
+# Virtual environments
+.venv/
+external/diffsinger-venv/
+
+# External upstream checkouts (cloned separately; see GITHUB_HANDOVER.md)
+external/DiffSinger/
+external/DiffSinger-remote/
+external/pc-ddsp/
+
+# Temporary/generated artifacts
+tmp/
+output/
+
+# Generated datasets (reproducible via examples/generate_dataset*.py)
+dataset/
+dataset_full/
+dataset_v2_small/
+dataset_v2_full/
+dataset_v2_stage_b/
+
+# Build artifacts
+aroceze_engine.egg-info/
+build/
+dist/
+
+# Large/generated binary artifacts
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.ckpt
+*.pt
+*.pth
+*.jit
+*.onnx
+*.safetensors
+*.h5
+*.npy

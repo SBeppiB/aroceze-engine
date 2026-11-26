@@ -98,14 +98,14 @@ This section summarizes the project's core documentation. For full details, plea
 
 This section details the rules governing the use of the **audio files and voice data** for the primary ALIZARIN voice and the minimum standard suggested guidelines for our users to adopt for all community-created voices.
 
-| Rule Category | ALIZARIN Voice Requirements | ALIZARIN Minimum Suggested Guidelines |
-| :--- | :--- | :--- |
-| **Commercial Music Use** | Allowed (Monetization permitted) | Allowed (Monetization permitted) |
-| **Hate Speech/Slander** | Strictly Prohibited and enforced. | Strictly Prohibited. |
-| **Impersonation/Fraud** | Strictly Prohibited and enforced. | Strictly Prohibited. |
-| **R-18/Adult Content** | Prohibited (unless explicitly permitted, see usage request form). | *(Not included in minimum suggested guidelines)* |
-| **Religious/Political Usage** | Prohibited (see documentation for details). | *(Not included in minimum suggested guidelines)* |
-| **Voice Redistribution** | Prohibited (Requires EULA agreement). | Prohibited. |
+| Rule Category                       | ALIZARIN Voice Requirements                                                                     | ALIZARIN Minimum Suggested Guidelines            |
+| :---------------------------------- | :---------------------------------------------------------------------------------------------- | :----------------------------------------------- |
+| **Commercial Music Use**            | Allowed (Monetization permitted)                                                                | Allowed (Monetization permitted)                 |
+| **Hate Speech/Slander**             | Strictly Prohibited and enforced.                                                               | Strictly Prohibited.                             |
+| **Impersonation/Fraud**             | Strictly Prohibited and enforced.                                                               | Strictly Prohibited.                             |
+| **R-18/Adult Content**              | Prohibited (unless explicitly permitted, see usage request form).                               | *(Not included in minimum suggested guidelines)* |
+| **Religious/Political Usage**       | Prohibited (see documentation for details).                                                     | *(Not included in minimum suggested guidelines)* |
+| **Voice Redistribution**            | Prohibited (Requires EULA agreement).                                                           | Prohibited.                                      |
 | **Voice Alterations/Modifications** | Prohibited, with Exceptions. (Prohibited modifications are detailed on the documentation page.) | *(Not included in minimum suggested guidelines)* |
 
 ### II. Character IP Requirements (The Image and Name)

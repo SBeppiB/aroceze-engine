@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aroceze-engine"
+version = "0.3.0"
+description = "ArocezeEngine: fully synthetic (no-human-inside) voice engine, fork of ALIZARIN Engine"
+readme = {text = "IMPLEMENTATION.md", content-type = "text/markdown"}
+license = {text = "LGPL-3.0"}
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+studio = ["PySide6>=6.6,<7"]
+
+[project.gui-scripts]
+aroceze-studio = "aroceze.studio.app:main"
+
+[tool.setuptools]
+packages = ["aroceze", "aroceze.studio"]
